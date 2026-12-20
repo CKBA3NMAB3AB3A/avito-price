@@ -1,0 +1,22 @@
+*.csv
+*.zip
+*.tar.gz
+*.pdf
+*.xlsx
+
+# Веса моделей и кэш с кандидатами
+best_model/
+runs/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.pkl
+*.joblib
+
+# Служебные файлы 
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.env
+drive/
